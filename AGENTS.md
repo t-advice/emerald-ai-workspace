@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Frontend-only by the user's explicit request: no server functions, database, auth or Lovable AI Gateway. AI calls go from the browser to the visitor's chosen provider with their own key (`src/lib/ai.ts`); without a key, `src/lib/demo.ts` builds output from the input. Why: must stay free to run and simple.
+- Colours come only from the black/white/emerald tokens in `src/styles.css`, errors included. Why: strict palette.
